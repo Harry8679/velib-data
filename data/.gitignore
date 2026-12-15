@@ -1,0 +1,19 @@
+# Environnement Python
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Données (téléchargées, régénérables)
+data/*.csv
+data/*.db
+data/*.parquet
+
+# Système / éditeur
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets (plus tard, pour les clés d'API)
+.env
+*.key
